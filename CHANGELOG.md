@@ -1,5 +1,9 @@
 # Changelog
 
+## 9.8.9
+- Fixed: houses with a lot of doors cost a lot of FPS. The moving part of every sliding, barn, French, glass and inside door was searched for again in every single frame. Thanks zoidberg for tracking it down.
+- Fixed: with a garage door in your house the game stuttered twice a second.
+
 ## 9.8.8
 - Works with the new version of the game, Schedule I 0.4.9. It needs S1API (Forked) 3.3.0 or newer, or S1API_048_Temporary, our copy of it. A mod manager installs the copy by itself.
 - Still playing an older version of Schedule I? Use the version before this one.
