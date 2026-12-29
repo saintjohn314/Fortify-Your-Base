@@ -1,5 +1,15 @@
 # Changelog
 
+## 9.8.11
+- Fixed: on Schedule I 0.4.8 and 0.4.9 the last public version (9.8.7) logged "Update error: Method not found" about once a second. None of its items were in the shops, the hired crew and the guard didn't come back, and it also kept other mods from loading their things. Thanks RonaldCHB for reporting it.
+- Fixed (co-op): friends now see your walls, the wood stove, the Giant Safe and the Prepper Pantry the way you do, with every slot. They used to see a grandfather clock, a small safe with 8 slots and a bare rack. Everyone in the game needs this update.
+- Fixed: when you beat a raid and what the raiders took went back on the shelf, a stack of the same thing that was still there disappeared. It's added to the stack now.
+- Fixed: somebody who had been knocked down gets up all the way again.
+- Fixed: things you already carry show their picture right after loading.
+- Fixed: saving before the crew and the guard are back at their posts no longer forgets that you hired them.
+- Safer: if a game update takes something away, only the part that needs it stays off instead of the whole mod.
+- If you saved with 9.8.7 on the new game version: everything you placed is still there. The hired crew, the guard, sniper rifles and rifle rounds are gone and have to be bought again.
+
 ## 9.8.10
 - Changed: the piece "Stained Glass" is out of the grand piano's list. The other 113 are all still there.
 
@@ -9,7 +19,7 @@
 
 ## 9.8.8
 - Works with the new version of the game, Schedule I 0.4.9. It needs S1API (Forked) 3.3.0 or newer, or S1API_048_Temporary, our copy of it. A mod manager installs the copy by itself.
-- Still playing an older version of Schedule I? Use the version before this one.
+- Still playing Schedule I 0.4.7? Use 9.8.7, the version before this one.
 - Fixed: in a new save your own hands stayed invisible when you punched.
 
 ## 9.8.7
@@ -110,4 +120,4 @@
 ## 9.6.3
 - Smoother Customize Appearance screen.
 
-Older changes are listed in README.txt and on the Nexus page.
+Older changes are listed on the Nexus page.
