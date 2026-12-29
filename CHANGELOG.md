@@ -1,5 +1,8 @@
 # Changelog
 
+## 9.8.10
+- Changed: the piece "Stained Glass" is out of the grand piano's list. The other 113 are all still there.
+
 ## 9.8.9
 - Fixed: houses with a lot of doors cost a lot of FPS. The moving part of every sliding, barn, French, glass and inside door was searched for again in every single frame. Thanks zoidberg for tracking it down.
 - Fixed: with a garage door in your house the game stuttered twice a second.
