@@ -1,5 +1,9 @@
 # Changelog
 
+## 9.8.12
+- Fixed: the auto restock no longer buys the same goods again on every trip when a handler carries them from one shelf to another. What goes to a station is still refilled.
+- Fixed: on Schedule I 0.4.9 the ground and whole buildings were missing in the pictures of the security cameras and the town cams whenever you couldn't see them yourself from where you stood.
+
 ## 9.8.11
 - Fixed: on Schedule I 0.4.8 and 0.4.9 the last public version (9.8.7) logged "Update error: Method not found" about once a second. None of its items were in the shops, the hired crew and the guard didn't come back, and it also kept other mods from loading their things. Thanks RonaldCHB for reporting it.
 - Fixed (co-op): friends now see your walls, the wood stove, the Giant Safe and the Prepper Pantry the way you do, with every slot. They used to see a grandfather clock, a small safe with 8 slots and a bare rack. Everyone in the game needs this update.
