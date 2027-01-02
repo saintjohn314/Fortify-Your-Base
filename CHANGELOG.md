@@ -1,5 +1,11 @@
 # Changelog
 
+## 9.8.13
+- Fixed: the auto restock could leave your workers without supplies for good, most often a botanist without soil or seeds. A slot that had run empty was forgotten as soon as you opened the shelf to look. It stays on the list now. What you take out yourself still comes off it.
+- Fixed: looking into a half used shelf lowered the amount it refills to. Just looking changes nothing now.
+- Fixed: an item that was off the price list for a moment, or a shelf at a property that loads late, was forgotten for good.
+- Fixed: a botanist's mushroom spawn station is restocked too (syringes and grain bags).
+
 ## 9.8.12
 - Fixed: the auto restock no longer buys the same goods again on every trip when a handler carries them from one shelf to another. What goes to a station is still refilled.
 - Fixed: on Schedule I 0.4.9 the ground and whole buildings were missing in the pictures of the security cameras and the town cams whenever you couldn't see them yourself from where you stood.

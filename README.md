@@ -12,7 +12,7 @@ Build your own fortified properties and battle the Benzies in gunfights and raid
 
 ## Download
 
-**[Download Fortify Your Base 9.8.12](https://github.com/saintjohn314/Fortify-Your-Base/raw/main/download/Fortify_Your_Base-9.8.12.zip)** (zip, 8.3 MB)
+**[Download Fortify Your Base 9.8.13](https://github.com/saintjohn314/Fortify-Your-Base/raw/main/download/Fortify_Your_Base-9.8.13.zip)** (zip, 8.3 MB)
 
 ## What's in it
 
